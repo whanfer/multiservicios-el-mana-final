@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiservicios Industriales El Mana</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="logo">
+           
+                <span class="logo-text">Multiservicios Industriales El Mana</span>
+            </div>
+        </div>
+    </header>
+        
+        <!-- Barra de navegación principal -->
+        <nav class="nav-main">
+            <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+                <span class="nav-toggle-line"></span>
+                <span class="nav-toggle-line"></span>
+                <span class="nav-toggle-line"></span>
+            </button>
+            <div class="nav-left">
+                <a href="#estructuras" class="nav-link">Estructuras</a>
+                <a href="#ventanas" class="nav-link active">Ventanas</a>
+                <a href="#puertas" class="nav-link">Puertas</a>
+                <a href="#galeria-trabajos" class="nav-link">Galería de video</a>
+            </div>
+            <div class="nav-right">
+                <div class="social-links" aria-label="Redes sociales">
+                    <a class="social-link whatsapp" href="https://wa.me/+573222412621" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M12 2C6.486 2 2 6.486 2 12c0 1.93.547 3.737 1.494 5.272L2 22l4.87-1.453A9.94 9.94 0 0 0 12 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18a7.96 7.96 0 0 1-4.08-1.12l-.293-.173-2.89.862.77-2.815-.19-.288A7.93 7.93 0 0 1 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8zm4.58-5.09c-.25-.125-1.47-.726-1.7-.81-.23-.083-.397-.125-.563.125-.167.25-.646.81-.793.975-.146.167-.292.188-.542.063-.25-.125-1.056-.389-2.01-1.24-.742-.662-1.242-1.48-1.388-1.73-.146-.25-.016-.385.11-.51.112-.112.25-.292.375-.438.125-.146.167-.25.25-.417.083-.167.042-.313-.02-.438-.063-.125-.563-1.355-.772-1.855-.204-.49-.412-.424-.563-.432l-.48-.01c-.167 0-.438.063-.667.313-.23.25-.875.855-.875 2.084 0 1.23.896 2.417 1.02 2.584.125.167 1.764 2.69 4.273 3.772.597.258 1.064.412 1.428.527.6.19 1.146.163 1.578.1.48-.073 1.47-.6 1.68-1.18.208-.58.208-1.077.146-1.18-.063-.104-.23-.167-.48-.292z"/>
+                        </svg>
+                    </a>
+                    <a class="social-link facebook" href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M22 12.06C22 6.505 17.523 2 12 2S2 6.505 2 12.06C2 17.08 5.657 21.24 10.438 22v-7.03H7.898v-2.91h2.54V9.845c0-2.522 1.492-3.915 3.777-3.915 1.094 0 2.238.196 2.238.196v2.475h-1.26c-1.242 0-1.63.777-1.63 1.573v1.886h2.773l-.443 2.91h-2.33V22C18.343 21.24 22 17.08 22 12.06z"/>
+                        </svg>
+                    </a>
+                    <a class="social-link instagram" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.75 6.5a.75.75 0 1 1-.75.75.75.75 0 0 1 .75-.75z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Sub-navegación -->
+        <nav class="nav-sub">
+            <a href="#porque" class="nav-sub-link active">Por qué elegirnos</a>
+            <a href="#cotizacion" class="nav-sub-link">Cotización</a>
+            <a href="#ubicacion" class="nav-sub-link">Ubicación</a>
+            <a href="#resenas" class="nav-sub-link">Reseñas</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section - Primera impresión -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-imagen">
+                <img src="assets/logo.png" alt="Profesional en soldadura y metalurgia" class="hero-img">
+            </div>
+            <div class="hero-texto">
+                <h1 class="hero-frase">Renueva tus estructuras, todo sobre metalurgia</h1>
+                <button class="cta-button" type="button" id="btn-ir-cotizacion">Solicita tu Presupuesto Gratis</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estructuras -->
+    <section class="estructuras section-animada" id="estructuras">
+        <div class="container">
+            <h2 class="section-title estructuras-titulo">Nuestras estructuras</h2>
+            <p class="section-lead estructuras-intro">
+                Diseñamos y fabricamos estructuras metálicas resistentes y funcionales para todo tipo de proyectos industriales y comerciales. Utilizamos materiales de alta calidad que garantizan durabilidad, seguridad y excelente comportamiento ante las condiciones climáticas..
+            </p>
+            <div class="estructuras-galeria galeria-slider" data-slider="estructuras">
+                <button class="galeria-slider-boton" type="button" data-slider-prev aria-label="Ver estructura anterior">
+                    <span aria-hidden="true">&#10094;</span>
+                </button>
+                <div class="galeria-slider-viewport">
+                    <article class="estructura-card estructura-card--animado slider-item-activa">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/estructura-1.png" alt="Estructura metálica en construcción - instalación de cubierta" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Estructuras metálicas y cubiertas</h3>
+                            <p class="estructura-card-texto">Diseñamos y fabricamos estructuras metálicas resistentes y funcionales para todo tipo de proyectos industriales y comerciales. Utilizamos materiales de alta calidad que garantizan durabilidad, seguridad y excelente comportamiento ante las condiciones climáticas..</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/estructura-2.jpeg" alt="Estructura de metal con techo de lámina" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Marcos y cerchas industriales</h3>
+                            <p class="estructura-card-texto">Nuestros sistemas de cerchas garantizan máxima estabilidad y rendimiento en bodegas, galpones y naves industriales, ofreciendo soluciones eficientes y de larga vida útil..</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/estructura-3.jpeg" alt="Montaje de estructura con andamios" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Montaje y armado en obra</h3>
+                            <p class="estructura-card-texto">Nuestro equipo técnico ejecuta trabajos en altura bajo protocolos estrictos de seguridad industrial, minimizando riesgos y optimizando tiempos de entrega..</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/estructura-4.jpeg" alt="Trabajadores en estructura metálica" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Proyectos a gran escala</h3>
+                            <p class="estructura-card-texto">Transformamos espacios amplios en infraestructuras sólidas y funcionales, diseñadas para durar y soportar operaciones exigentes.</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/estructura5.jpeg" alt="Trabajadores en estructura metálica" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Proyectos a gran escala</h3>
+                            <p class="estructura-card-texto">Transformamos espacios amplios en infraestructuras sólidas y funcionales, diseñadas para durar y soportar operaciones exigentes.</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/estructura6.jpeg" alt="Trabajadores en estructura metálica" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Proyectos a gran escala</h3>
+                            <p class="estructura-card-texto">Transformamos espacios amplios en infraestructuras sólidas y funcionales, diseñadas para durar y soportar operaciones exigentes.</p>
+                        </div>
+                    </article>
+                </div>
+                <button class="galeria-slider-boton" type="button" data-slider-next aria-label="Ver siguiente estructura">
+                    <span aria-hidden="true">&#10095;</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="estructuras section-animada" id="ventanas">
+        <div class="container">
+            <h2 class="section-title estructuras-titulo">Nuestras ventanas</h2>
+            <p class="section-lead estructuras-intro">
+                En nuestra empresa fabricamos ventanas metálicas diseñadas para ofrecer seguridad, ventilación y estética en un solo sistema. Cada estructura es elaborada con precisión, utilizando perfiles resistentes y materiales de alta calidad que garantizan larga vida útil y excelente desempeño frente a la humedad, el sol y la lluvia 
+            </p>
+            <div class="estructuras-galeria galeria-slider" data-slider="ventanas">
+                <button class="galeria-slider-boton" type="button" data-slider-prev aria-label="Ver ventana anterior">
+                    <span aria-hidden="true">&#10094;</span>
+                </button>
+                <div class="galeria-slider-viewport">
+                    <article class="estructura-card estructura-card--animado slider-item-activa">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/ventana1.jpg" alt="Ventana metálica - diseño 1" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Sistemas y Diseños Disponibles</h3>
+                            <p class="estructura-card-texto">Diseñamos y fabricamos ventanas metálicas que combinan estética, resistencia y funcionalidad. Trabajamos con materiales de alta calidad que garantizan durabilidad, seguridad y excelente comportamiento frente a las condiciones climáticas.</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/ventana2.jpg" alt="Ventana metálica - diseño 2" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Ventanas Residenciales</h3>
+                            <p class="estructura-card-texto">Diseñamos ventanas para hogares que combinan elegancia y protección. Incorporamos marcos reforzados, sistemas de cierre seguros y acabados modernos que se integran perfectamente con cualquier estilo de construcción.</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/ventana3.jpg" alt="Ventana metálica - diseño 3" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Ventanas Industriales y Comerciales</h3>
+                            <p class="estructura-card-texto">Fabricamos ventanas de alto rendimiento para bodegas, talleres, fábricas y locales comerciales. Están diseñadas para soportar uso continuo y condiciones exigentes, manteniendo estabilidad estructural y bajo mantenimiento.</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/ventana4.jpg" alt="Ventana metálica - diseño 4" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Calidad y Proceso de Fabricación</h3>
+                            <p class="estructura-card-texto">Nuestros procesos incluyen corte preciso, soldadura estructural de alta calidad y acabados resistentes a la corrosión. Cada ventana pasa por controles que garantizan firmeza, estabilidad y excelente presentación.</p>
+                        </div>
+                    </article>
+                </div>
+                <button class="galeria-slider-boton" type="button" data-slider-next aria-label="Ver siguiente ventana">
+                    <span aria-hidden="true">&#10095;</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="estructuras section-animada" id="puertas">
+        <div class="container">
+            <h2 class="section-title estructuras-titulo">Nuestras puertas</h2>
+            <p class="section-lead estructuras-intro">
+                Diseñamos y fabricamos puertas metálicas que combinan seguridad, resistencia y diseño. Cada pieza es elaborada con materiales de alta calidad y acabados profesionales, garantizando durabilidad, protección y excelente desempeño ante cualquier condición climática.
+            </p>
+            <div class="estructuras-galeria galeria-slider" data-slider="puertas">
+                <button class="galeria-slider-boton" type="button" data-slider-prev aria-label="Ver puerta anterior">
+                    <span aria-hidden="true">&#10094;</span>
+                </button>
+                <div class="galeria-slider-viewport">
+                    <article class="estructura-card estructura-card--animado slider-item-activa">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/puerta1.jpg" alt="Puerta metálica residencial - modelo 1" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Puertas metálicas residenciales</h3>
+                            <p class="estructura-card-texto">Fabricamos puertas metálicas para viviendas con diseños modernos y personalizados. Ofrecen alta resistencia, sistemas de seguridad reforzados y acabados estéticos que aportan elegancia y protección al hogar.</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/puerta2.jpg" alt="Puerta metálica industrial - modelo 1" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Puertas industriales</h3>
+                            <p class="estructura-card-texto">Desarrollamos puertas metálicas industriales de alto rendimiento, ideales para bodegas, fábricas y espacios comerciales. Están diseñadas para soportar uso continuo, cargas exigentes y condiciones ambientales extremas.</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/puerta3.jpg" alt="Puerta metálica personalizada - modelo 1" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Puertas con diseño personalizado</h3>
+                            <p class="estructura-card-texto">Creamos puertas a la medida, adaptadas a las necesidades específicas de cada cliente. Desde modelos minimalistas hasta estructuras más robustas, garantizamos funcionalidad sin sacrificar estilo.</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/puerta4.jpg" alt="Instalación profesional de puerta metálica" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Instalación y montaje profesional</h3>
+                            <p class="estructura-card-texto">Nuestro equipo técnico realiza la instalación bajo estrictos estándares de seguridad y precisión, asegurando un ajuste perfecto y máxima durabilidad en cada proyecto.</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/puerta5.jpeg" alt="Instalación profesional de puerta metálica" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Instalación y montaje profesional</h3>
+                            <p class="estructura-card-texto">Nuestro equipo técnico realiza la instalación bajo estrictos estándares de seguridad y precisión, asegurando un ajuste perfecto y máxima durabilidad en cada proyecto.</p>
+                        </div>
+                    </article>
+                    <article class="estructura-card estructura-card--animado">
+                        <div class="estructura-card-img-wrap" role="button" tabindex="0" aria-label="Ver imagen completa">
+                            <img src="assets/puerta6.jpeg" alt="Instalación profesional de puerta metálica" class="estructura-img" loading="lazy">
+                        </div>
+                        <div class="estructura-card-body">
+                            <h3 class="estructura-card-titulo">Instalación y montaje profesional</h3>
+                            <p class="estructura-card-texto">Nuestro equipo técnico realiza la instalación bajo estrictos estándares de seguridad y precisión, asegurando un ajuste perfecto y máxima durabilidad en cada proyecto.</p>
+                        </div>
+                    </article>
+                </div>
+                <button class="galeria-slider-boton" type="button" data-slider-next aria-label="Ver siguiente puerta">
+                    <span aria-hidden="true">&#10095;</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Galería de video -->
+    <section class="section section-animada" id="galeria-trabajos">
+        <div class="container">
+            <h2 class="section-title">Galería de video</h2>
+            <p class="section-lead">Mira algunos videos de nuestros procesos y trabajos realizados en estructuras, ventanas y puertas metálicas.</p>
+            <div class="galeria-trabajos-grid">
+                <a href="detalle.html?item=video-estructura" class="galeria-trabajo-card galeria-trabajo-card-video">
+                    <div class="galeria-trabajo-media">
+                        <video src="assets/estructuravideo.mp4" muted loop playsinline controls></video>
+                    </div>
+                    <div class="galeria-trabajo-label">Video de trabajo en estructuras</div>
+                </a>
+                <a href="detalle.html?item=video2" class="galeria-trabajo-card galeria-trabajo-card-video">
+                    <div class="galeria-trabajo-media">
+                        <video src="assets/video2.mp4" muted loop playsinline controls></video>
+                    </div>
+                    <div class="galeria-trabajo-label">Nuestro equipo altamente calificado </div>
+                </a>
+                <a href="detalle.html?item=video3" class="galeria-trabajo-card galeria-trabajo-card-video">
+                    <div class="galeria-trabajo-media">
+                        <video src="assets/video3.mp4" muted loop playsinline controls></video>
+                    </div>
+                    <div class="galeria-trabajo-label">las alturas no son un problema</div>
+                </a>
+                <a href="detalle.html?item=video4" class="galeria-trabajo-card galeria-trabajo-card-video">
+                    <div class="galeria-trabajo-media">
+                        <video src="assets/video4.mp4" muted loop playsinline controls></video>
+                    </div>
+                    <div class="galeria-trabajo-label">contamos con herramientas de alta confiabilidad</div>
+                </a>
+                <a href="detalle.html?item=video6" class="galeria-trabajo-card galeria-trabajo-card-video">
+                    <div class="galeria-trabajo-media">
+                        <video src="assets/video6.mp4" muted loop playsinline controls></video>
+                    </div>
+                    <div class="galeria-trabajo-label">soldadura en estructuras 100% garantizada</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por qué elegirnos -->
+    <section class="section section-alt section-animada" id="porque">
+        <div class="container">
+            <h2 class="section-title">¿Por qué elegirnos?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3 class="feature-title">Calidad garantizada</h3>
+                    <p class="feature-text">Materiales duraderos y acabados profesionales en cada proyecto.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 class="feature-title">Asesoría personalizada</h3>
+                    <p class="feature-text">Te ayudamos a elegir la mejor solución según tu espacio y presupuesto.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 class="feature-title">Instalación rápida</h3>
+                    <p class="feature-text">Equipo experto, tiempos claros y trabajo limpio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cotización -->
+    <section class="section section-cotizacion section-animada" id="cotizacion">
+        <div class="container">
+            <div class="cotizacion-layout">
+                <div class="cotizacion-info">
+                    <div class="cotizacion-badge">
+                        <span class="cotizacion-badge-dot"></span>
+                        Respuesta rápida por WhatsApp
+                    </div>
+                    <h2 class="section-title">Cotización</h2>
+                    <p class="section-lead">Cuéntanos qué necesitas y te contactamos lo antes posible con una propuesta clara y sin compromiso.</p>
+                    <ul class="cotizacion-beneficios">
+                        <li class="cotizacion-beneficio-item">
+                            <span class="cotizacion-beneficio-icon">✓</span>
+                            <span><span class="cotizacion-resaltado">Asesoría sin costo</span> para elegir la mejor solución para tu espacio.</span>
+                        </li>
+                        <li class="cotizacion-beneficio-item">
+                            <span class="cotizacion-beneficio-icon">✓</span>
+                            <span><span class="cotizacion-resaltado">Tiempos de respuesta cortos</span> vía WhatsApp o llamada.</span>
+                        </li>
+                        <li class="cotizacion-beneficio-item">
+                            <span class="cotizacion-beneficio-icon">✓</span>
+                            <span><span class="cotizacion-resaltado">Proyectos a medida</span> en estructuras, ventanas y puertas metálicas.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="cotizacion-form-wrap">
+                    <form class="quote-form" action="#" method="post">
+                        <div class="form-grid">
+                            <label class="field">
+                                <span class="field-label">Nombre</span>
+                                <input class="field-input" type="text" name="nombre" placeholder="Tu nombre" required>
+                            </label>
+                            <label class="field">
+                                <span class="field-label">Teléfono</span>
+                                <input class="field-input" type="tel" name="telefono" placeholder="Ej: 3001234567" required>
+                            </label>
+                            <label class="field">
+                                <span class="field-label">Servicio</span>
+                                <select class="field-input" name="servicio" required>
+                                    <option value="" selected disabled>Selecciona una opción</option>
+                                    <option value="estructuras">Estructuras</option>
+                                    <option value="ventanas">Ventanas</option>
+                                    <option value="puertas">Puertas</option>
+                                </select>
+                            </label>
+                            <label class="field field-full">
+                                <span class="field-label">Mensaje</span>
+                                <textarea class="field-input" name="mensaje" rows="4" placeholder="Describe medidas, material y ubicación (si aplica)"></textarea>
+                            </label>
+                        </div>
+                        <button class="primary-button" type="submit">Solicitar cotización</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación -->
+    <section class="section section-alt section-animada" id="ubicacion">
+        <div class="container">
+            <h2 class="section-title">Ubicación</h2>
+            <div class="location-grid">
+                <div class="location-card">
+                    <h3 class="feature-title">Visítanos</h3>
+                    <p class="feature-text">Dirección: <strong>barrio el porvenir / apartado</strong></p>
+                    <p class="feature-text">Horario: Lunes a Sábado, 8:00 a.m. - 6:00 p.m.</p>
+                    <p class="feature-text">Teléfono: <strong>+573222412621</strong></p>
+                </div>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d587.496357190211!2d-76.60858765847478!3d7.875320317525269!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1770737946924!5m2!1ses-419!2sco"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Sección de Reseñas -->
+    <section class="reseñas section-animada" id="resenas">
+        <div class="container">
+            <div class="reseñas-layout">
+                <div class="reseñas-left">
+                    <h2 class="section-title section-title-left">Reseñas</h2>
+                    <p class="section-lead section-lead-left">
+                        Opiniones reales de clientes sobre nuestros servicios y la calidad de instalación.
+                    </p>
+                </div>
+
+                <div class="reseñas-right">
+                    <div class="reseñas-list">
+                        <!-- Reseña 1 -->
+                        <div class="reseña-card">
+                            <div class="reseña-header">
+                                <h4 class="reseña-empresa">Catalina Castro</h4>
+                                <div class="reseña-stars">★★★★★</div>
+                            </div>
+                            <p class="reseña-texto">
+                                Excelente servicio y calidad en los productos. La instalación fue rápida y profesional.
+                                Recomendamos totalmente sus servicios.
+                            </p>
+                            <a href="#" class="reseña-link">Leer más →</a>
+                        </div>
+
+                        <!-- Reseña 2 -->
+                        <div class="reseña-card">
+                            <div class="reseña-header">
+                                <h4 class="reseña-empresa">Jose Miguel Medina </h4>
+                                <div class="reseña-stars">★★★★☆</div>
+                            </div>
+                            <p class="reseña-texto">
+                                Muy satisfechos con el resultado final. Las ventanas cumplen todas nuestras expectativas
+                                y el equipo fue muy profesional durante todo el proceso.
+                            </p>
+                            <a href="#" class="reseña-link">Leer más →</a>
+                        </div>
+
+                        <!-- Reseña 3 -->
+                        <div class="reseña-card">
+                            <div class="reseña-header">
+                                <h4 class="reseña-empresa">Mundo Llaves</h4>
+                                <div class="reseña-stars">★★★★★</div>
+                            </div>
+                            <p class="reseña-texto">
+                                Calidad excepcional y atención al cliente impecable. Nuestro proyecto quedó perfecto
+                                gracias a su experiencia y dedicación.
+                            </p>
+                            <a href="#" class="reseña-link">Leer más →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Multiservicios Industriales El Mana. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox para ver imagen o video -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+        <button type="button" class="lightbox-cerrar" aria-label="Cerrar">&times;</button>
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-contenido">
+            <img src="" alt="" class="lightbox-img" id="lightbox-img">
+            <video class="lightbox-video" id="lightbox-video" controls></video>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            var cards = document.querySelectorAll('.estructura-card--animado');
+            var sections = document.querySelectorAll('.section-animada');
+            if (!cards.length && !sections.length) return;
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) entry.target.classList.add('visible');
+                });
+            }, { rootMargin: '0px 0px -60px 0px', threshold: 0.1 });
+            cards.forEach(function (card) { observer.observe(card); });
+            sections.forEach(function (sec) { observer.observe(sec); });
+        })();
+
+        // Carruseles horizontales para estructuras / ventanas / puertas
+        (function () {
+            var sliders = document.querySelectorAll('[data-slider]');
+            if (!sliders.length) return;
+
+            sliders.forEach(function (slider) {
+                var cards = slider.querySelectorAll('.estructura-card');
+                if (!cards.length) return;
+
+                var autoPlayMs = 2500; // tiempo entre cambios automáticos (2.5s)
+                var pausaDespuesInteraccionMs = 6000; // pausa tras interacción del usuario (6s)
+                var currentIndex = 0;
+                var startX = 0;
+                var startY = 0;
+                var isSwiping = false;
+                var intervalo = null;
+                var pausaTimeout = null;
+
+                function mostrar(indice) {
+                    var total = cards.length;
+                    if (indice < 0) indice = total - 1;
+                    if (indice >= total) indice = 0;
+
+                    cards.forEach(function (card, i) {
+                        if (i === indice) {
+                            card.classList.add('slider-item-activa');
+                        } else {
+                            card.classList.remove('slider-item-activa');
+                        }
+                    });
+
+                    currentIndex = indice;
+                    slider.dataset.currentIndex = String(currentIndex);
+                }
+
+                var btnPrev = slider.querySelector('[data-slider-prev]');
+                var btnNext = slider.querySelector('[data-slider-next]');
+
+                function irAnterior() {
+                    mostrar(currentIndex - 1);
+                }
+
+                function irSiguiente() {
+                    mostrar(currentIndex + 1);
+                }
+
+                function iniciarAutoPlay() {
+                    if (intervalo) return;
+                    intervalo = setInterval(irSiguiente, autoPlayMs);
+                }
+
+                function detenerAutoPlay() {
+                    if (intervalo) {
+                        clearInterval(intervalo);
+                        intervalo = null;
+                    }
+                }
+
+                function pausarYReanudarLuego() {
+                    detenerAutoPlay();
+                    if (pausaTimeout) {
+                        clearTimeout(pausaTimeout);
+                        pausaTimeout = null;
+                    }
+                    pausaTimeout = setTimeout(function () {
+                        iniciarAutoPlay();
+                    }, pausaDespuesInteraccionMs);
+                }
+
+                if (btnPrev) {
+                    btnPrev.addEventListener('click', function () {
+                        irAnterior();
+                        pausarYReanudarLuego();
+                    });
+                }
+
+                if (btnNext) {
+                    btnNext.addEventListener('click', function () {
+                        irSiguiente();
+                        pausarYReanudarLuego();
+                    });
+                }
+
+                // Soporte de deslizamiento táctil (móvil)
+                var touchTarget = slider.querySelector('.galeria-slider-viewport') || slider;
+
+                touchTarget.addEventListener('touchstart', function (e) {
+                    if (!e.touches || !e.touches.length) return;
+                    var touch = e.touches[0];
+                    startX = touch.clientX;
+                    startY = touch.clientY;
+                    isSwiping = false;
+                }, { passive: true });
+
+                touchTarget.addEventListener('touchmove', function (e) {
+                    if (!e.touches || !e.touches.length) return;
+                    var touch = e.touches[0];
+                    var dx = touch.clientX - startX;
+                    var dy = touch.clientY - startY;
+
+                    if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 30) {
+                        // movimiento principalmente horizontal
+                        isSwiping = true;
+                    }
+                }, { passive: true });
+
+                touchTarget.addEventListener('touchend', function (e) {
+                    if (!isSwiping) return;
+                    var touch = e.changedTouches && e.changedTouches[0];
+                    if (!touch) return;
+                    var dx = touch.clientX - startX;
+
+                    if (Math.abs(dx) > 40) {
+                        if (dx < 0) {
+                            // deslizar hacia la izquierda -> siguiente
+                            irSiguiente();
+                        } else {
+                            // deslizar hacia la derecha -> anterior
+                            irAnterior();
+                        }
+                        pausarYReanudarLuego();
+                    }
+                    isSwiping = false;
+                });
+
+                // Auto‑avance cuando el usuario no interactúa
+                iniciarAutoPlay();
+
+                // Pausar el auto‑avance al pasar el mouse por encima y reanudar al salir
+                slider.addEventListener('mouseenter', function () {
+                    detenerAutoPlay();
+                });
+
+                slider.addEventListener('mouseleave', function () {
+                    iniciarAutoPlay();
+                });
+
+                // Estado inicial
+                mostrar(0);
+            });
+        })();
+
+        (function () {
+            var lightbox = document.getElementById('lightbox');
+            var lightboxImg = document.getElementById('lightbox-img');
+            var lightboxVideo = document.getElementById('lightbox-video');
+            var btnCerrar = lightbox.querySelector('.lightbox-cerrar');
+            var overlay = lightbox.querySelector('.lightbox-overlay');
+            var wraps = document.querySelectorAll('.estructura-card-img-wrap');
+            var videoCards = document.querySelectorAll('.galeria-trabajo-card-video');
+
+            function mostrarImagen(src, alt) {
+                if (!lightboxImg) return;
+                if (lightboxVideo) {
+                    lightboxVideo.pause();
+                    lightboxVideo.removeAttribute('src');
+                    lightboxVideo.style.display = 'none';
+                }
+                lightboxImg.src = src;
+                lightboxImg.alt = alt || 'Imagen ampliada';
+                lightboxImg.style.display = 'block';
+                lightbox.hidden = false;
+                document.body.style.overflow = 'hidden';
+                btnCerrar.focus();
+            }
+
+            function mostrarVideo(src) {
+                if (!lightboxVideo) return;
+                if (lightboxImg) {
+                    lightboxImg.src = '';
+                    lightboxImg.style.display = 'none';
+                }
+                lightboxVideo.src = src;
+                lightboxVideo.style.display = 'block';
+                lightbox.hidden = false;
+                document.body.style.overflow = 'hidden';
+                try {
+                    lightboxVideo.play();
+                } catch (e) {}
+                btnCerrar.focus();
+            }
+
+            function cerrarLightbox() {
+                lightbox.hidden = true;
+                document.body.style.overflow = '';
+                if (lightboxVideo) {
+                    lightboxVideo.pause();
+                    lightboxVideo.removeAttribute('src');
+                }
+            }
+
+            wraps.forEach(function (wrap) {
+                var img = wrap.querySelector('.estructura-img');
+                if (!img) return;
+                wrap.addEventListener('click', function () {
+                    mostrarImagen(img.src, img.alt);
+                });
+                wrap.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        mostrarImagen(img.src, img.alt);
+                    }
+                });
+            });
+
+            // Abrir videos de la galería en el lightbox al hacer clic
+            videoCards.forEach(function (card) {
+                var video = card.querySelector('video');
+                if (!video) return;
+                card.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    var src = video.currentSrc || video.src;
+                    if (src) {
+                        mostrarVideo(src);
+                    }
+                });
+            });
+
+            if (btnCerrar) btnCerrar.addEventListener('click', cerrarLightbox);
+            if (overlay) overlay.addEventListener('click', cerrarLightbox);
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && !lightbox.hidden) cerrarLightbox();
+            });
+        })();
+
+        // Botón del inicio -> desplazar a Cotización
+        (function () {
+            var btnIr = document.getElementById('btn-ir-cotizacion');
+            var seccionCotizacion = document.getElementById('cotizacion');
+            if (!btnIr || !seccionCotizacion) return;
+            btnIr.addEventListener('click', function () {
+                seccionCotizacion.scrollIntoView({ behavior: 'smooth' });
+            });
+        })();
+
+        // Enviar formulario de Cotización a WhatsApp
+        (function () {
+            var form = document.querySelector('.quote-form');
+            if (!form) return;
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                var data = new FormData(form);
+                var nombre = (data.get('nombre') || '').trim();
+                var telefono = (data.get('telefono') || '').trim();
+                var servicio = (data.get('servicio') || '').trim();
+                var mensaje = (data.get('mensaje') || '').trim();
+
+                var texto = "Hola, quiero una cotización.%0A%0A" +
+                    "Nombre: " + nombre + "%0A" +
+                    "Teléfono: " + telefono + "%0A" +
+                    "Servicio: " + servicio + "%0A" +
+                    "Mensaje: " + (mensaje || "Sin detalles adicionales");
+
+                var url = "https://wa.me/+573222412621?text=" + encodeURIComponent(decodeURIComponent(texto));
+                window.open(url, "_blank");
+            });
+        })();
+
+        (function () {
+            const navMain = document.querySelector('.nav-main');
+            const navToggle = document.querySelector('.nav-toggle');
+            const navLinks = document.querySelectorAll('.nav-left .nav-link');
+            if (!navMain) return;
+
+            function handleScroll() {
+                  if (document.documentElement.scrollTop > 50) {
+                    navMain.classList.add('nav-main-scrolled');
+                } else {
+                    navMain.classList.remove('nav-main-scrolled');
+                }
+            }
+
+            document.addEventListener('scroll', handleScroll);
+
+            if (navToggle) {
+                navToggle.addEventListener('click', function () {
+                    const isOpen = navMain.classList.toggle('nav-open');
+                    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                });
+            }
+
+            // Cerrar menú al hacer clic en un enlace (en móvil)
+            navLinks.forEach(function (link) {
+                link.addEventListener('click', function () {
+                    if (window.innerWidth <= 768 && navMain.classList.contains('nav-open')) {
+                        navMain.classList.remove('nav-open');
+                        if (navToggle) {
+                            navToggle.setAttribute('aria-expanded', 'false');
+                        }
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
